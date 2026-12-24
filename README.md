@@ -2,7 +2,7 @@
 
 Current launcher version: **3.0.1**
 
-Download [`eVoPatcher.zip`](https://github.com/Naeksu/eVo-Patcher/raw/main/eVoPatcher.zip). That zip contains only `eVoPatcher.exe`. Do not use GitHub **Code → Download ZIP** (that packs the whole repo).
+Open [github.com/Naeksu/eVoPatcher](https://github.com/Naeksu/eVoPatcher) and use **Code → Download ZIP**. Unzip and run `eVoPatcher.exe`.
 
 eVoPatcher is the Windows launcher for **Retro Karmia** and **Miracle**. It adds your license, puts the bot into the game you choose, and starts that bot client.
 
