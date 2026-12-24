@@ -1,6 +1,6 @@
 # eVoPatcher
 
-Current launcher version: **3.0.1**
+Current launcher version: **3.0.2**
 
 Open [github.com/Naeksu/eVoPatcher](https://github.com/Naeksu/eVoPatcher) and use **Code → Download ZIP**. Unzip and run `eVoPatcher.exe`.
 
